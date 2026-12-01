@@ -1,0 +1,98 @@
+/* Sayfanın tamamını kaplayan ve kartı ortalayan dış kapsayıcı */
+.page {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Ana içerik kartı: sade, modern ve açık tema uyumlu kutu */
+.card {
+  width: 100%;
+  max-width: 560px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 20px;
+  padding: 48px 36px;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+/* Ekran boyutuna göre esnek ölçeklenen ana başlık stili */
+.title {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+/* "Açık Tema Aktif" yazısını taşıyan hap (pill) biçimli etiket */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 9999px;
+  background-color: var(--bg-badge);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Etiket solundaki parlak durum noktası */
+.status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--badge-dot);
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+}
+
+/* Ana etkileşim butonu ve üzerine gelme / tıklama / odaklanma durumları */
+.action-button {
+  appearance: none;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  background-color: var(--accent-bg);
+  color: var(--accent-text);
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+/* Fare butonun üzerine geldiğinde arka plan rengini hafifçe açar */
+.action-button:hover {
+  background-color: var(--accent-bg-hover);
+}
+
+/* Tıklama anında hafif basılma efekti */
+.action-button:active {
+  transform: scale(0.98);
+}
+
+/* Klavye ile gezinme (Tab) için erişilebilirlik odak çerçevesi */
+.action-button:focus-visible {
+  outline: 2px solid var(--accent-bg);
+  outline-offset: 3px;
+}
+
+/* Butona basıldığında beliren bilgilendirme kutusu */
+.info-message {
+  margin: 0;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background-color: var(--bg-info);
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
